@@ -71,7 +71,7 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/<you>/gitlab-wrapped.git
+git clone https://github.com/IKdotShark/GitLab-wrapper.git
 cd gitlab-wrapped
 pip install -r requirements.txt
 
